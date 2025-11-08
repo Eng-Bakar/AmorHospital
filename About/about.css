@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "nunito sans", sans-serif;
+}
+/* Blue Sky  -->  #4979D1 */
+:root {
+    --blue-sky : #4979D1;
+    --blue-light : #F2F2F2;
+}
+.topHeader {
+    width: 100%;
+    height: 30px;
+    background-color: var(--blue-sky) ;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    padding: 0px 30px;
+    color: white;
+    gap: 20px;
+}
+.header {
+    width: 100%;
+    height: 70px;
+    /* background: red; */
+    box-shadow: 0 4px 8px -2px rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 30px;
+    align-items: center;
+}
+.header .logo img {
+    width: 50px;
+    height: 55px;
+}
+.header .logo h1 {
+    font-size: 25px;
+}
+.header .logo h1 span {
+    color: var(--blue-sky);
+}
+.header .logo {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+nav {
+    display: flex;
+    flex-direction: 10px;
+    gap: 20px;
+    font-size: 18px;
+}
+nav a {
+    text-decoration: none;
+    color: black;
+}
+nav a:hover {
+ color: #4979D1;
+ text-decoration: underline;
+}
+.header button {
+    width: 130px;
+    height: 40px;
+    background-color: var(--blue-sky);
+    color: white;
+    border: none;
+    border-radius:  5px;
+    font-size: 16px;
+}
+
+/* Footer section */
+footer {
+    width: 100%;
+    height: 250px;
+    background-color: #4979D1;
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 30px;
+    align-items: center;
+}
+.footerRight {
+    width: 200px;
+    color: white;
+}
+.footerLogo {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.footerLogo img {
+    width: 50px;
+    height: 55px;
+    filter: brightness(0) invert(1);
+}
+.footerLogo h1 {
+    font-size: 20px;
+    color: white;
+}
+.footerRight p {
+    font-size: 14px;
+}
+ul {
+    color: white;
+    line-height: 23px;
+    list-style: none;
+}
+ul .listTitle {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+ul li {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    line-height: 18px;
+    margin-top: 8px;
+}
+ul li i {
+    font-size: 22px;
+}
+.footerIcons {
+    width: 200px;
+    height: 35px;
+    background: white;
+    color: black;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.footerIcons i {
+    font-size: 20px;
+}
